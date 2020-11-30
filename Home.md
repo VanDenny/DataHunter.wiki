@@ -1,1 +1,1 @@
-Welcome to the DataHunter wiki!
+本项目收集各类开放数据，供研究分析使用，咨询联系575548935@qq.com
